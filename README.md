@@ -8,6 +8,6 @@ Plz be nice to me or I'll cry.
 ![img_alt](KenganAshuraImage.jpg)
 ![img_alt](KenganAshuraImageColors.jpg)
 ![img_alt](Sato.png)
-![img_alt](Makima2.png)
+![img_alt](MAKIMA_PLANCHE FINALE copie.png.png)
 ![img_alt](power.png)
 ![img_alt](LastOne.png)
